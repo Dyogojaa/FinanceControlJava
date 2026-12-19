@@ -1,0 +1,406 @@
+
+.contas-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.contas-page-header,
+.contas-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.contas-page-header h1 {
+  margin: 0 0 7px;
+  font-size: 25px;
+  color: #202b3c;
+}
+
+.contas-page-header p,
+.contas-list-header p {
+  margin: 0;
+  color: #8993a4;
+  font-size: 13px;
+}
+
+.contas-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 17px;
+  background: #3563e9;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.contas-primary-button:hover {
+  background: #244fc9;
+}
+
+.contas-primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.contas-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.contas-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+}
+
+.contas-summary-icon,
+.conta-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  color: #3563e9;
+  background: #edf2ff;
+}
+
+.contas-summary-card span,
+.conta-card-balance span {
+  display: block;
+  margin-bottom: 7px;
+  color: #8993a4;
+  font-size: 12px;
+}
+
+.contas-summary-card strong {
+  color: #202b3c;
+  font-size: 20px;
+}
+
+.contas-list-panel {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+}
+
+.contas-list-header {
+  margin-bottom: 24px;
+}
+
+.contas-list-header h2 {
+  margin: 0 0 6px;
+  color: #202b3c;
+  font-size: 17px;
+}
+
+.contas-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 280px;
+  padding: 10px 13px;
+  border: 1px solid #e6eaf0;
+  border-radius: 9px;
+  color: #8993a4;
+}
+
+.contas-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #202b3c;
+  font-size: 12px;
+}
+
+.contas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.conta-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.conta-card:hover {
+  border-color: #cbd7fa;
+  transform: translateY(-2px);
+}
+
+.conta-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.conta-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.conta-status.ativa {
+  color: #16875b;
+  background: #e8f7ef;
+}
+
+.conta-status.inativa {
+  color: #8a6470;
+  background: #f5edf0;
+}
+
+.conta-card-info {
+  margin-top: 17px;
+}
+
+.conta-card-info h3 {
+  margin: 0 0 5px;
+  color: #202b3c;
+  font-size: 15px;
+}
+
+.conta-card-info span {
+  display: block;
+  color: #667085;
+  font-size: 12px;
+}
+
+.conta-card-info small {
+  display: block;
+  margin-top: 7px;
+  color: #8993a4;
+  font-size: 11px;
+}
+
+.conta-card-balance {
+  margin-top: 23px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0f5;
+}
+
+.conta-card-balance strong {
+  color: #202b3c;
+  font-size: 20px;
+}
+
+.conta-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.conta-card-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border: 1px solid #e6eaf0;
+  border-radius: 7px;
+  background: #fff;
+  color: #526078;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.conta-card-actions button:hover {
+  background: #f5f7fb;
+}
+
+.conta-card-actions .conta-delete-button {
+  color: #d34d5b;
+}
+
+.contas-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 220px;
+  color: #8993a4;
+  text-align: center;
+}
+
+.contas-empty strong {
+  color: #526078;
+  font-size: 14px;
+}
+
+.contas-empty span {
+  font-size: 12px;
+}
+
+.contas-error {
+  margin-bottom: 15px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #fff0f0;
+  color: #b83240;
+  font-size: 12px;
+}
+
+.contas-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 29, 45, 0.55);
+}
+
+.contas-modal {
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.contas-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 23px 25px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.contas-modal-header h2 {
+  margin: 0 0 6px;
+  color: #202b3c;
+  font-size: 18px;
+}
+
+.contas-modal-header p {
+  margin: 0;
+  color: #8993a4;
+  font-size: 12px;
+}
+
+.contas-close-button {
+  display: flex;
+  border: none;
+  background: transparent;
+  color: #8993a4;
+  cursor: pointer;
+}
+
+.contas-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  padding: 24px 25px;
+}
+
+.contas-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.contas-form-group label {
+  color: #526078;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.contas-form-group input,
+.contas-form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #e1e6ee;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #202b3c;
+  font-size: 13px;
+}
+
+.contas-form-group input:focus,
+.contas-form-group select:focus {
+  border-color: #3563e9;
+}
+
+.contas-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #526078;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.contas-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 18px 25px;
+  border-top: 1px solid #edf0f5;
+}
+
+.contas-secondary-button {
+  padding: 11px 16px;
+  border: 1px solid #e1e6ee;
+  border-radius: 8px;
+  background: #fff;
+  color: #526078;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .contas-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .contas-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .contas-page-header,
+  .contas-list-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .contas-search {
+    width: auto;
+  }
+
+  .contas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contas-list-panel {
+    padding: 17px;
+  }
+}
