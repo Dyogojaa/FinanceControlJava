@@ -1,0 +1,35 @@
+{
+  "name": "financecontrol-qa-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:ui": "playwright test tests/ui",
+    "test:smoke": "playwright test tests/api/smoke.spec.ts tests/ui/smoke.spec.ts",
+    "report": "playwright show-report",
+    "ai:analyze": "tsx src/ai/analyze-report.ts",
+    "typecheck": "tsc --noEmit",
+    "install:browsers": "playwright install chromium",
+    "test:accounts": "playwright test tests/api/accounts.spec.ts --project=api",
+    "test:categories": "playwright test tests/api/categories.spec.ts --project=api",
+    "test:core": "playwright test tests/api/accounts.spec.ts tests/api/categories.spec.ts tests/api/transactions.spec.ts tests/api/transfers.spec.ts tests/api/investments.spec.ts tests/api/cards.spec.ts tests/api/dashboard.spec.ts tests/api/reports.spec.ts tests/api/integration.spec.ts tests/api/security.spec.ts tests/api/integrity.spec.ts --project=api",
+    "test:transactions": "playwright test tests/api/transactions.spec.ts --project=api",
+    "test:transfers": "playwright test tests/api/transfers.spec.ts --project=api",
+    "test:investments": "playwright test tests/api/investments.spec.ts --project=api",
+    "test:cards": "playwright test tests/api/cards.spec.ts --project=api",
+    "test:dashboard": "playwright test tests/api/dashboard.spec.ts --project=api",
+    "test:reports": "playwright test tests/api/reports.spec.ts --project=api",
+    "test:integration": "playwright test tests/api/integration.spec.ts --project=api",
+    "test:security": "playwright test tests/api/security.spec.ts --project=api",
+    "test:integrity": "playwright test tests/api/integrity.spec.ts --project=api"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^22.15.30",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "dotenv": "^16.6.1"
+  }
+}

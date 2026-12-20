@@ -10,10 +10,8 @@ import {
   Save,
   Landmark,
   PiggyBank,
-  CreditCard,
   CircleDollarSign,
   CheckCircle2,
-  Ban,
 } from "lucide-react";
 
 import type { Conta } from "../types/conta";

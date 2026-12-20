@@ -3,6 +3,7 @@ package br.com.financecontrol.comum.exception;
 
 import br.com.financecontrol.exception.CategoriaNaoEncontradaException;
 import br.com.financecontrol.exception.ContaNaoEncontradaException;
+import br.com.financecontrol.exception.TransacaoNaoEncontradaException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
@@ -87,5 +88,18 @@ public class GlobalExceptionHandler {
         return ResponseEntity
                 .status(HttpStatus.BAD_REQUEST)
                 .body(erro);
+    }
+
+    @ExceptionHandler(TransacaoNaoEncontradaException.class)
+    public ResponseEntity<ErroResposta> tratarTransacaoNaoEncontrada(
+            TransacaoNaoEncontradaException exception) {
+
+        ErroResposta erro = new ErroResposta(
+                HttpStatus.NOT_FOUND.value(),
+                HttpStatus.NOT_FOUND.getReasonPhrase(),
+                exception.getMessage()
+        );
+
+        return ResponseEntity.status(HttpStatus.NOT_FOUND).body(erro);
     }
 }
